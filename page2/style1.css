@@ -1,0 +1,307 @@
+
+/* =================================
+   PAGE 02 - MEMORY WEBSITE
+================================= */
+
+.page2-header {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #ffe2ed,
+        #fff8fb,
+        #fbd1e1
+    );
+}
+
+.page2-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 6vw, 55px);
+    color: #4678ad;
+    margin: 25px 0;
+}
+
+.page2-header p {
+    color: #a85b7c;
+}
+
+.header-heart {
+    font-size: 75px;
+    color: #e66b98;
+    margin-top: 20px;
+    animation: heartbeat 1.5s infinite;
+}
+
+
+/* =================================
+   MEMORY CARDS
+================================= */
+
+.favourite-card {
+    max-width: 750px;
+    margin: 75px auto;
+    padding: 35px;
+
+    text-align: center;
+
+    background: #fffafb;
+    border: 1px solid #f5c7d8;
+    border-radius: 18px;
+
+    box-shadow: 0 8px 30px #e9bdce;
+
+    opacity: 0;
+    transform: translateY(45px);
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.favourite-card.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.favourite-card h2 {
+    font-family: 'Playfair Display', serif;
+    color: #b34470;
+    font-size: 32px;
+    margin: 18px 0;
+}
+
+/* FATHER, CAT, BIKE AND FRIENDS IMAGES */
+
+.favourite-card img {
+    width: 100%;
+    height: auto;
+    max-height: 500px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 12px;
+    margin: 15px 0 25px;
+    background: #fff;
+}
+
+.favourite-card p:not(.small-text) {
+    font-size: 14px;
+    line-height: 2;
+    color: #805067;
+}
+
+.favourite-card h3 {
+    color: #c34d7b;
+    margin-top: 20px;
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+}
+
+
+/* =================================
+   SECRET PAGE SECTION
+================================= */
+
+.secret-section {
+    text-align: center;
+    padding: 100px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #ffe2ed,
+        #fff8fb
+    );
+}
+
+.secret-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    color: #b34470;
+    margin: 20px;
+}
+
+.secret-section p {
+    max-width: 500px;
+    margin: 15px auto;
+    line-height: 1.8;
+    color: #805067;
+}
+
+.secret-heart {
+    font-size: 70px;
+    color: #e66b98;
+    margin: 20px;
+    animation: heartbeat 1.5s infinite;
+}
+
+
+/* =================================
+   PAGE 03 BUTTON
+================================= */
+
+.secret-section .next-button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 35px;
+
+    border-radius: 30px;
+    background: #d96591;
+
+    color: white;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.secret-section .next-button:hover {
+    background: #ad3d6c;
+    transform: scale(1.05);
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    font-size: 12px;
+    color: #bd7593;
+    background: #fff5f8;
+}
+
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 600px) {
+
+    .page2-header {
+        min-height: 65vh;
+    }
+
+    .favourite-card {
+        margin: 35px 15px;
+        padding: 22px;
+    }
+
+    .favourite-card h2 {
+        font-size: 26px;
+    }
+
+    .favourite-card img {
+        max-height: 300px;
+    }
+
+    .secret-section {
+        padding: 75px 20px;
+    }
+
+    .secret-section h2 {
+        font-size: 29px;
+    }
+
+/* =================================
+   PAGE 02 - LUXURY SCRAPBOOK THEME
+================================= */
+
+body {
+    background: #fff4ed;
+}
+
+.page2-header {
+    min-height: 75vh;
+    background:
+        radial-gradient(circle at 10% 20%, #f8cbd7 0%, transparent 35%),
+        radial-gradient(circle at 90% 80%, #efd2bd 0%, transparent 35%),
+        linear-gradient(135deg, #fff3e8, #fce4e8, #fff8f0);
+    border-bottom: 3px solid #e9bdc5;
+}
+
+.page2-header h1 {
+    color: #9d4664;
+    letter-spacing: 1px;
+}
+
+.page2-header p {
+    color: #87556a;
+}
+
+/* MEMORY CARDS */
+
+.favourite-card {
+    background: #fffaf4;
+    border: 2px solid #efd4c9;
+    border-radius: 25px;
+    padding: 35px;
+    box-shadow: 0 12px 35px rgba(153, 91, 100, 0.15);
+    position: relative;
+    overflow: hidden;
+}
+
+.favourite-card::before {
+    content: "♡";
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 35px;
+    color: #e9b8c5;
+}
+
+.favourite-card h2 {
+    color: #9d4664;
+}
+
+.favourite-card img {
+    border: 5px solid white;
+    box-shadow: 0 5px 20px rgba(120, 70, 80, 0.18);
+    border-radius: 18px;
+}
+
+.favourite-card p:not(.small-text) {
+    color: #77515b;
+    font-size: 15px;
+}
+
+.favourite-card h3 {
+    color: #b34f75;
+}
+
+/* SECRET SECTION */
+
+.secret-section {
+    background:
+        radial-gradient(circle at top left, #f4c9d5, transparent 45%),
+        linear-gradient(135deg, #fff0e9, #f9dce5);
+    border-top: 2px solid #e9bdc5;
+}
+
+.secret-section h2 {
+    color: #9d4664;
+}
+
+.secret-section .next-button {
+    background: #a94d70;
+    box-shadow: 0 5px 18px rgba(169, 77, 112, 0.25);
+}
+
+.secret-section .next-button:hover {
+    background: #80334f;
+}
+
+footer {
+    background: #fff0e9;
+    color: #a45e77;
+}
+
+    
+
+}
+

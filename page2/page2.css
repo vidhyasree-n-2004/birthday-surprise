@@ -1,0 +1,136 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #ffc4d8,
+        #fff0f5,
+        #fbd1e1
+    );
+
+    padding: 20px;
+}
+
+.decorations {
+    font-size: 30px;
+    letter-spacing: 8px;
+    margin-bottom: 25px;
+}
+
+.secret-container {
+    width: 100%;
+    max-width: 600px;
+
+    padding: 45px 30px;
+
+    background: #fffafd;
+    border: 3px dashed #efabc5;
+    border-radius: 30px;
+
+    box-shadow: 0 15px 40px #dfa8bd;
+}
+
+.lock {
+    font-size: 75px;
+    margin-bottom: 20px;
+}
+
+.small-heading {
+    color: #c34d7b;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.secret-container h1 {
+    color: #a33d69;
+    font-family: Georgia, serif;
+    font-size: 35px;
+    margin: 25px 0;
+}
+
+.description {
+    color: #80556a;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.gift {
+    font-size: 65px;
+    margin: 20px;
+}
+
+.secret-container h2 {
+    color: #b34470;
+    margin: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 16px;
+    border: 2px solid #efabc5;
+    border-radius: 30px;
+    outline: none;
+    text-align: center;
+    font-size: 16px;
+}
+
+input:focus {
+    border-color: #b34470;
+}
+
+button {
+    margin-top: 22px;
+    padding: 16px 30px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: #c34d7b;
+    color: white;
+
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #96345c;
+    transform: scale(1.04);
+}
+
+#errorMessage {
+    color: #e04467;
+    margin-top: 18px;
+    font-weight: bold;
+}
+
+.hint {
+    color: #a66c84;
+    font-size: 13px;
+    margin-top: 25px;
+}
+
+@media(max-width: 600px) {
+    .secret-container {
+        padding: 35px 20px;
+    }
+
+    .secret-container h1 {
+        font-size: 27px;
+    }
+}
